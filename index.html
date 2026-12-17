@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Volleyball Pro</title>
+<style>
+body{margin:0;overflow:hidden;font:16px system-ui,sans-serif;color:#fff;background:#081a33}
+#score{position:fixed;top:12px;left:50%;transform:translateX(-50%);background:#0d2b52;border-bottom:4px solid #ffd23f;padding:8px 20px;white-space:nowrap;font-weight:700;text-align:center}
+#msg{position:fixed;bottom:18px;width:100%;text-align:center;text-shadow:0 2px 4px #000}
+#menu{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:0 8vw;background:linear-gradient(90deg,#081a33ee 35%,transparent)}
+#menu[hidden]{display:none}h1{font:italic 900 clamp(40px,8vw,96px)/.95 Impact,sans-serif;margin:0}
+label,select,button{width:240px}button{padding:14px;border:0;background:#ffd23f;color:#081a33;font-weight:800;font-size:18px;cursor:pointer}
+</style></head><body>
+<div id="score"></div><div id="msg"></div>
+<div id="menu"><h1>VOLLEYBALL<br>PRO</h1>
+<label>Difficulty<br><select id="diff"><option value="0">Beginner</option><option value="1" selected>Amateur</option><option value="2">Professional</option><option value="3">Legendary</option></select></label>
+<label>Venue<br><select id="venue"><option>Indoor arena</option><option>Beach court</option><option>Championship stadium</option></select></label>
+<label>Volume<br><input id="vol" type="range" min="0" max="1" step=".05" value=".6"></label>
+<button id="play">Play match</button><small>Developed by Pengly</small></div>
+<script type="module" src="/src/main.ts"></script></body></html>
